@@ -1,0 +1,14 @@
+{
+  "appId": "com.siraj.admin",
+  "appName": "إدارة السراج المنير",
+  "webDir": "www",
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    }
+  }
+}
